@@ -7,9 +7,9 @@ Sistem ini dirancang untuk membantu penyelenggaraan penjualan tiket konser lokal
 | NIM | Nama | Peran |
 |---|---|---|
 | 24161562008 | Hana Meyta Wulansari | Penulis ADR / Koordinator |
-| 24161562014 | Nama anggota 2 | Analis kebutuhan |
-| 24161562018 | Nama anggota 3 | Analis solusi & biaya |
-| 24161562033 | Nama anggota 4 | Perancang diagram |
+| 24161562014 | Maharani Palupi | Analis kebutuhan |
+| 24161562018 | Dian Adellya Lestari | Analis solusi & biaya |
+| 24161562033 | Rara Restu Ritvantowi | Perancang diagram |
 
 ## Aplikasi dasar
 
