@@ -1,6 +1,6 @@
 # Pengujian Tugas Besar: tb-kel8
 
-> Kelompok: **<8>** · Kelas: **<5A>** · Studi kasus: **<Tiket Konser Lokal>**
+> Kelompok: **8** · Kelas: **5A** · Studi kasus: **Tiket Konser Lokal**
 > URL Render: `https://tb-kel8.onrender.com`
 >
 
@@ -24,10 +24,6 @@ Aplikasi yang di-deploy di P10 adalah aplikasi dasar buku tamu (halaman utama, `
 | Jarang gagal (turunan, tidak tertulis di bagian 4) | `http_req_failed` saat load test | Error rate < 1% |
 | Uptime 99,5% per bulan (bagian 4) | Uptime monitor ke `/health` tiap 5 menit, ≥ 24 jam | Uptime ≥ 99,5% (jendela 24 jam = 288 cek, maksimal 1 cek gagal) |
 | Pulih bila ada gangguan (turunan, tidak tertulis di bagian 4) | Hentikan DB lokal ±20 detik, catat jam (F.3) | Pulih < 5 menit |
-
-Catatan:
-- Kebutuhan 5.3 (registrasi dan login) dan 5.5 (admin mengelola konser) tidak diuji di P10 karena aplikasi uji belum memiliki fitur tersebut. Bila kelompok menambahkannya, uji sebagai F-08 dan seterusnya.
-- 100 VU diambil dari "pengguna bersamaan" skenario 1.000 pengguna. Skenario 10.000 pengguna (1.000 bersamaan) melebihi batas 100 VU di modul, jadi tidak diuji.
 
 ---
 
