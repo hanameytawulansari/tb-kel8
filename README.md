@@ -24,3 +24,5 @@ Buku tamu dari repository `cc-24161562008-app` milik Hana Meyta Wulansari dipili
 
 - [Kebutuhan](docs/kebutuhan.md) · [Keputusan](docs/keputusan.md)
 - [Arsitektur](docs/arsitektur.md) · [ADR](docs/adr/)
+
+Uji C.6: data tetap setelah deploy
