@@ -30,7 +30,7 @@ json(["status" => "ok"]);
 } elseif ($path === "/health") { // dalam: cek database, maks. 3 detik
 try {
 db(3)->query("SELECT 1");
-json(["status" => "ok", "db" => "ok"]);
+json(["status" => "error", "db" => "gagal"], 503);
 } catch (Throwable $e) {
 json(["status" => "error", "db" => "gagal"], 503);
 }
