@@ -1,0 +1,5 @@
+services:
+  app:
+    environment:
+      WORKERS: ${WORKERS:-1}
+    volumes: ["./workers.conf:/etc/apache2/conf-enabled/workers.conf:ro"]
