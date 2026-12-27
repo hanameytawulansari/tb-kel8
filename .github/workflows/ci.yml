@@ -1,4 +1,3 @@
-
 name: ci-cd
 
 on:
@@ -17,6 +16,11 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      - name: Scan dependensi (composer audit)
+        run: >-
+          docker run --rm -v "$PWD:/app" -w /app composer:2.10.3
+          composer audit --locked
+
       - name: Nama image
         run: |
           REPO="${GITHUB_REPOSITORY,,}"
@@ -29,6 +33,16 @@ jobs:
         run: |
           docker compose up -d --wait
           curl -fsS --retry 3 --retry-connrefused localhost:8080/health
+
+      - name: Scan image, gagal bila CRITICAL
+        # trivy-action v0.36.0, dikunci SHA penuh
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
+        with:
+          image-ref: ${{ env.IMAGE }}
+          version: v0.76.0
+          severity: CRITICAL
+          ignore-unfixed: true
+          exit-code: "1"
 
       - name: Push ke GHCR
         if: github.event_name == 'push'
